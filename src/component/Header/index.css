@@ -1,0 +1,135 @@
+/* Header Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent;
+  color: white;
+  width: 350px;
+  height: 56.7px;
+  padding-top: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .header {
+    width: 1000px;
+    height: 106.55px;
+    opacity: 1;
+
+  }
+}
+
+
+/* Navigation Links */
+.nav {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  gap: 20px;
+}
+
+.nav a {
+  color: #313131;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hamburger Menu for Mobile */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  width: 14.28px;
+  height: 12px;
+  opacity: 1;
+  top: 2px;
+  left: 0.86px;
+  border-width: 1.71px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+    color: #000000;
+  }
+}
+
+
+.heading-card {
+  width: 100px;
+  height: 43.77px;
+  padding-bottom: 0px;
+}
+
+.logo {
+  background: transparent;
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .logo {
+    display: block;
+    width: 200px;
+    height: 87.55px;
+    opacity: 1;
+    left: 7.5px;
+    margin-right: 20px;
+  }
+}
+
+.mobile-logo {
+  display: block;
+}
+
+@media screen and (min-width: 768px) {
+  .mobile-logo {
+    display: none;
+  }
+}
+
+.icons-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.icons {
+  height: 16px;
+  width: 16px;
+  margin-right: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .icons {
+    height: 44px;
+    width: 44px;
+  }
+}
+
+.questions {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .questions {
+    display: block;
+    color: #313131;
+  }
+}
